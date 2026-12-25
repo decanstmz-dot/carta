@@ -1,0 +1,929 @@
+
+/* ==================================================
+   PROYECTO: CARTA PARA BRIAN
+   ESTILO: MISTERIOSO, ELEGANTE Y DORADO
+================================================== */
+
+
+/* --------------------------------
+   1. CONFIGURACIÓN GENERAL
+-------------------------------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:root {
+    --azul-fondo: #0c1422;
+    --azul-medio: #172438;
+    --azul-tarjeta: #1c2b40;
+    --azul-hover: #263950;
+
+    --dorado: #c5a66a;
+    --dorado-claro: #e4cf9d;
+
+    --marfil: #f1e9da;
+    --texto-secundario: #c1c9d3;
+
+    --borde: rgba(197, 166, 106, 0.35);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: 'Montserrat', sans-serif;
+
+    color: var(--marfil);
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            #263950 0%,
+            #142237 38%,
+            #0c1422 85%
+        );
+
+    background-attachment: fixed;
+}
+
+
+/* --------------------------------
+   2. CONTENEDOR PRINCIPAL
+-------------------------------- */
+
+.contenedor-principal {
+    width: 90%;
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    padding: 65px 0 35px;
+}
+
+
+/* --------------------------------
+   3. ENCABEZADO
+-------------------------------- */
+
+.encabezado {
+    max-width: 700px;
+
+    margin: 0 auto 45px;
+
+    text-align: center;
+
+    animation: aparecer 1.2s ease both;
+}
+
+.etiqueta {
+    color: var(--dorado);
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    font-weight: 500;
+}
+
+.ornamento {
+    color: var(--dorado);
+
+    font-size: 23px;
+
+    margin: 18px 0;
+}
+
+.encabezado h1 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(42px, 7vw, 68px);
+
+    font-weight: 400;
+
+    line-height: 1.1;
+
+    margin-bottom: 22px;
+
+    color: var(--marfil);
+}
+
+.introduccion {
+    max-width: 590px;
+
+    margin: 0 auto;
+
+    color: var(--texto-secundario);
+
+    font-size: 13px;
+
+    line-height: 2;
+}
+
+
+/* --------------------------------
+   4. TARJETA DEL JUEGO
+-------------------------------- */
+
+.juego {
+    width: 100%;
+
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    padding: 40px 38px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(32, 48, 69, 0.97),
+            rgba(19, 31, 48, 0.98)
+        );
+
+    border: 1px solid var(--borde);
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 25px 65px rgba(0, 0, 0, 0.30),
+        inset 0 1px 0 rgba(255,255,255,0.035);
+
+    animation: aparecer 1s ease both;
+}
+
+
+/* Número de pregunta */
+
+.numero-pregunta {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: var(--dorado);
+
+    font-size: 9px;
+
+    letter-spacing: 2.5px;
+}
+
+.numero-pregunta span:first-child {
+    font-size: 14px;
+
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.linea {
+    width: 35px;
+
+    height: 1px;
+
+    background: var(--dorado);
+}
+
+
+/* Títulos */
+
+.juego h2,
+.sorpresa h2,
+.carta h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 39px;
+
+    font-weight: 400;
+
+    color: var(--marfil);
+}
+
+.juego h2 {
+    margin: 22px 0 15px;
+}
+
+.descripcion {
+    max-width: 500px;
+
+    margin: 0 auto;
+
+    color: var(--texto-secundario);
+
+    font-size: 12px;
+
+    line-height: 2;
+}
+
+
+/* Separadores */
+
+.separador {
+    margin: 24px 0;
+
+    color: var(--dorado);
+
+    font-size: 19px;
+}
+
+.juego h3 {
+    color: var(--marfil);
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 25px;
+
+    font-weight: 500;
+
+    margin-bottom: 9px;
+}
+
+.instruccion {
+    color: #9caaba;
+
+    font-size: 10px;
+
+    margin-bottom: 25px;
+}
+
+
+/* --------------------------------
+   5. OPCIONES DEL JUEGO
+-------------------------------- */
+
+.opciones {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 13px;
+}
+
+.opcion {
+    width: 100%;
+
+    min-height: 112px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 17px 14px;
+
+    text-align: left;
+
+    font-family: 'Montserrat', sans-serif;
+
+    color: var(--marfil);
+
+    background: rgba(12, 20, 34, 0.55);
+
+    border: 1px solid var(--borde);
+
+    border-radius: 11px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.35s ease,
+        border-color 0.35s ease,
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.opcion:hover {
+    background: var(--azul-hover);
+
+    border-color: var(--dorado);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.20);
+}
+
+.opcion:focus-visible,
+.sobre:focus-visible {
+    outline: 2px solid var(--dorado-claro);
+
+    outline-offset: 4px;
+}
+
+.numero {
+    color: var(--dorado);
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 27px;
+
+    flex-shrink: 0;
+}
+
+.texto-opcion {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    flex: 1;
+}
+
+.texto-opcion strong {
+    font-size: 11px;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+}
+
+.texto-opcion small {
+    color: #aeb9c7;
+
+    font-size: 9px;
+
+    line-height: 1.6;
+}
+
+.flecha {
+    color: var(--dorado);
+
+    font-size: 17px;
+
+    opacity: 0;
+
+    transition: opacity 0.3s ease;
+}
+
+.opcion:hover .flecha {
+    opacity: 1;
+}
+
+
+/* Mensaje de respuesta */
+
+.mensaje {
+    min-height: 20px;
+
+    margin-top: 22px;
+
+    color: var(--dorado-claro);
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* --------------------------------
+   6. SECCIÓN DEL SOBRE
+-------------------------------- */
+
+.sorpresa {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    padding: 45px 25px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(32, 48, 69, 0.97),
+            rgba(19, 31, 48, 0.98)
+        );
+
+    border: 1px solid var(--borde);
+
+    border-radius: 18px;
+
+    box-shadow: 0 25px 65px rgba(0,0,0,0.3);
+
+    animation: aparecer 1.3s ease both;
+}
+
+.sorpresa h2 {
+    margin-bottom: 12px;
+}
+
+.texto-sorpresa {
+    max-width: 390px;
+
+    margin: 0 auto;
+
+    color: var(--texto-secundario);
+
+    font-size: 12px;
+
+    line-height: 1.9;
+}
+
+
+/* --------------------------------
+   7. SOBRE AZUL NOCHE
+-------------------------------- */
+
+.sobre {
+    position: relative;
+
+    display: block;
+
+    width: 210px;
+
+    height: 140px;
+
+    margin: 55px auto 30px;
+
+    padding: 0;
+
+    border: 1px solid var(--dorado);
+
+    border-radius: 5px;
+
+    background: #23364f;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.35),
+        0 0 30px rgba(197,166,106,0.10);
+
+    perspective: 800px;
+
+    transition: transform 0.4s ease;
+}
+
+.sobre:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Interior */
+
+.parte-interior {
+    position: absolute;
+
+    inset: 0;
+
+    background: #e8ddc7;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    border-radius: 5px;
+}
+
+
+/* Solapa */
+
+.solapa {
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 3;
+
+    background: #314761;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 65%
+    );
+
+    transform-origin: top;
+
+    transition: transform 1s ease;
+
+    backface-visibility: visible;
+}
+
+
+/* Sello */
+
+.sello {
+    position: absolute;
+
+    top: 42%;
+
+    left: 50%;
+
+    z-index: 4;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 39px;
+
+    height: 39px;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    color: #152238;
+
+    background:
+        radial-gradient(
+            circle at 35% 30%,
+            #f0dcaa,
+            #c5a66a 70%,
+            #9c7940
+        );
+
+    font-size: 19px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+
+/* Apertura */
+
+.sobre.abierto .solapa {
+    transform: rotateX(180deg);
+}
+
+.sobre.abierto .sello {
+    opacity: 0;
+
+    transition: opacity 0.4s ease;
+}
+
+.instruccion-sobre {
+    color: var(--dorado-claro);
+
+    font-size: 11px;
+
+    letter-spacing: 0.5px;
+}
+
+
+/* --------------------------------
+   8. CARTA REVELADA
+-------------------------------- */
+
+.carta {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    animation: revelarCarta 1.6s ease both;
+}
+
+.carta-contenido {
+    position: relative;
+
+    padding: 48px 42px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #f5efdf,
+            #e8ddc7
+        );
+
+    color: #29384b;
+
+    border: 1px solid #c5a66a;
+
+    border-radius: 4px;
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,0.4),
+        inset 0 0 30px rgba(160,130,80,0.08);
+}
+
+.etiqueta-carta {
+    color: #967644;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    display: block;
+
+    text-align: center;
+}
+
+.carta .ornamento {
+    text-align: center;
+
+    color: #a9884d;
+}
+
+.carta h2 {
+    text-align: center;
+
+    color: #25364a;
+
+    font-size: 46px;
+
+    margin-bottom: 12px;
+}
+
+.saludo {
+    text-align: center;
+
+    color: #69717b;
+
+    font-size: 12px;
+
+    font-style: italic;
+}
+
+.carta .separador {
+    text-align: center;
+
+    color: #a9884d;
+}
+
+.mensaje-carta {
+    max-width: 480px;
+
+    margin: 0 auto;
+
+    color: #414b58;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 19px;
+
+    line-height: 1.9;
+
+    text-align: justify;
+}
+
+.mensaje-carta p {
+    margin-bottom: 19px;
+}
+
+.firma {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    gap: 7px;
+
+    margin-top: 35px;
+
+    color: #68717c;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 17px;
+}
+
+.firma strong {
+    color: #8e7040;
+
+    font-size: 23px;
+
+    font-weight: 500;
+}
+
+
+/* --------------------------------
+   9. PIE DE PÁGINA
+-------------------------------- */
+
+.pie {
+    margin-top: 60px;
+
+    text-align: center;
+
+    color: var(--texto-secundario);
+}
+
+.pie span {
+    color: var(--dorado);
+
+    font-size: 20px;
+}
+
+.pie p {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 19px;
+
+    margin: 10px 0;
+}
+
+.pie small {
+    color: var(--dorado);
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+}
+
+
+/* --------------------------------
+   10. ANIMACIONES
+-------------------------------- */
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+@keyframes revelarCarta {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(30px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* --------------------------------
+   11. ADAPTACIÓN PARA IPHONE
+-------------------------------- */
+
+@media (max-width: 600px) {
+
+    .contenedor-principal {
+        width: 90%;
+
+        padding: 45px 0 25px;
+    }
+
+    .encabezado {
+        margin-bottom: 35px;
+    }
+
+    .encabezado h1 {
+        font-size: 43px;
+    }
+
+    .introduccion {
+        font-size: 12px;
+
+        line-height: 1.9;
+    }
+
+    .juego {
+        padding: 30px 19px;
+    }
+
+    .juego h2 {
+        font-size: 34px;
+    }
+
+    .descripcion {
+        font-size: 11px;
+    }
+
+    .juego h3 {
+        font-size: 23px;
+    }
+
+    .opciones {
+        grid-template-columns: 1fr;
+
+        gap: 11px;
+    }
+
+    .opcion {
+        min-height: 83px;
+
+        padding: 14px 15px;
+    }
+
+    .texto-opcion strong {
+        font-size: 12px;
+    }
+
+    .texto-opcion small {
+        font-size: 10px;
+    }
+
+    .flecha {
+        opacity: 1;
+    }
+
+    .sorpresa {
+        padding: 38px 18px;
+    }
+
+    .sorpresa h2 {
+        font-size: 34px;
+    }
+
+    .sobre {
+        width: 190px;
+
+        height: 125px;
+    }
+
+    .carta-contenido {
+        padding: 35px 22px;
+    }
+
+    .carta h2 {
+        font-size: 39px;
+    }
+
+    .mensaje-carta {
+        font-size: 18px;
+
+        text-align: left;
+    }
+
+    .firma {
+        margin-top: 25px;
+    }
+
+    .pie {
+        margin-top: 40px;
+    }
+
+}
+
+
+/* --------------------------------
+   12. PANTALLAS MUY PEQUEÑAS
+-------------------------------- */
+
+@media (max-width: 360px) {
+
+    .encabezado h1 {
+        font-size: 37px;
+    }
+
+    .juego {
+        padding: 25px 14px;
+    }
+
+    .opcion {
+        gap: 9px;
+
+        padding: 12px;
+    }
+
+    .texto-opcion strong {
+        font-size: 11px;
+    }
+
+}
+
+
+/* --------------------------------
+   13. ACCESIBILIDAD
+-------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+    }
+
+}

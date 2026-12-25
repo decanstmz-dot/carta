@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Una sorpresa para mamá</title>
+
+    <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+
+<body class="pagina-mama">
+
+    <main class="mama-contenedor">
+
+        <header class="mama-encabezado">
+
+            <span class="mama-simbolo">♡</span>
+
+            <p class="mama-etiqueta">
+                UN RECUERDO MUY ESPECIAL
+            </p>
+
+            <h1>Para alguien muy importante...</h1>
+
+            <p class="mama-introduccion">
+                Antes de descubrir lo que preparé para ti,
+                quiero hacerte una pequeña pregunta.
+                Seguramente conoces muy bien la respuesta.
+            </p>
+
+        </header>
+
+        <section class="mama-panel">
+
+            <span class="mama-icono">✧</span>
+
+            <h2>¿Recuerdas esta fecha?</h2>
+
+            <p>
+                El día en que llegó al mundo una persona
+                que siempre tendrá un lugar especial en tu vida.
+            </p>
+
+            <label for="fechaMama">
+                Introduce su fecha de nacimiento
+            </label>
+
+            <input
+                type="date"
+                id="fechaMama"
+                aria-label="Fecha de nacimiento"
+            >
+
+            <button
+                type="button"
+                onclick="comprobarFecha()">
+
+                Descubrir mi sorpresa
+
+            </button>
+
+            <p id="respuestaMama" aria-live="polite"></p>
+
+            <div id="sorpresaMama" hidden>
+
+                <div class="mama-sobre">✉</div>
+
+                <h2>¡Lo recordaste!</h2>
+
+                <p>
+                    Hay palabras que llevo tiempo queriendo
+                    compartir contigo.
+                </p>
+
+                <a href="carta-mama.html">
+                    Abrir mi carta ♡
+                </a>
+
+            </div>
+
+        </section>
+
+        <footer class="mama-pie">
+            <p>Con mucho cariño, para ti. ♡</p>
+        </footer>
+
+    </main>
+
+    <script>
+
+        function comprobarFecha() {
+
+            const fecha =
+                document.getElementById("fechaMama").value;
+
+            const respuesta =
+                document.getElementById("respuestaMama");
+
+            const sorpresa =
+                document.getElementById("sorpresaMama");
+
+            // Formato: AÑO-MES-DÍA
+
+            const fechaCorrecta = "2004-07-29";
+
+            sorpresa.hidden = true;
+
+            if (fecha === "") {
+
+                respuesta.textContent =
+                    "Primero introduce una fecha.";
+
+                return;
+
+            }
+
+            if (fecha === fechaCorrecta) {
+
+                respuesta.textContent =
+                    "Has encontrado el recuerdo correcto. ♡";
+
+                sorpresa.hidden = false;
+
+            } else {
+
+                respuesta.textContent =
+                    "Esa no es la fecha correcta. Inténtalo nuevamente.";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>

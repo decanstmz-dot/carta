@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Una experiencia para Brayan</title>
+
+    <!-- Tipografías elegantes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Estilos exclusivos de Brian -->
+    <link rel="stylesheet" href="estilos/brayan.css">
+</head>
+
+<body>
+
+    <main class="contenedor-principal">
+
+        <!-- ENCABEZADO -->
+        <header class="encabezado">
+
+            <span class="etiqueta">
+                UN PEQUEÑO RECUERDO PARA TI
+            </span>
+
+            <div class="ornamento">✦</div>
+
+            <h1>Antes de continuar...</h1>
+
+            <p class="introduccion">
+                Hay personas que llegan a nuestra vida
+                y dejan recuerdos que permanecen con nosotros,
+                incluso cuando pasa el tiempo.
+            </p>
+
+        </header>
+
+
+        <!-- JUEGO -->
+        <section class="juego" id="juego">
+
+            <div class="numero-pregunta">
+                <span>01</span>
+                <span class="linea"></span>
+                <span>UN RECUERDO COMPARTIDO</span>
+            </div>
+
+            <h2>Una pequeña pregunta</h2>
+
+            <p class="descripcion">
+                Imagina que vuelves a encontrarte con
+                una persona que aprecias muchísimo.
+                Ha pasado tiempo desde la última vez
+                que se vieron y tienes la oportunidad
+                de demostrarle cuánto significa para ti.
+            </p>
+
+            <div class="separador">
+                <span>✧</span>
+            </div>
+
+            <h3>¿Qué elegirías hacer?</h3>
+
+            <p class="instruccion">
+                Selecciona la opción que consideres correcta.
+            </p>
+
+
+            <!-- OPCIONES -->
+            <div class="opciones">
+
+                <button class="opcion" onclick="comprobar(1)">
+
+                    <span class="numero">01</span>
+
+                    <span class="texto-opcion">
+                        <strong>Mirarla fijamente</strong>
+                        <small>Una mirada que lo dice todo.</small>
+                    </span>
+
+                    <span class="flecha">→</span>
+
+                </button>
+
+
+                <button class="opcion" onclick="comprobar(2)">
+
+                    <span class="numero">02</span>
+
+                    <span class="texto-opcion">
+                        <strong>Distanciarte de ella</strong>
+                        <small>Tomar un poco de distancia.</small>
+                    </span>
+
+                    <span class="flecha">→</span>
+
+                </button>
+
+
+                <button class="opcion" onclick="comprobar(3)">
+
+                    <span class="numero">03</span>
+
+                    <span class="texto-opcion">
+                        <strong>Tomarla de las manos</strong>
+                        <small>Un saludo especial.</small>
+                    </span>
+
+                    <span class="flecha">→</span>
+
+                </button>
+
+
+                <button class="opcion" onclick="comprobar(4)">
+
+                    <span class="numero">04</span>
+
+                    <span class="texto-opcion">
+                        <strong>Darle un abrazo</strong>
+                        <small>Una forma de demostrar cariño.</small>
+                    </span>
+
+                    <span class="flecha">→</span>
+
+                </button>
+
+            </div>
+
+            <p id="mensaje" class="mensaje"></p>
+
+        </section>
+
+
+        <!-- SOBRE MISTERIOSO -->
+        <section id="sorpresa" class="sorpresa" hidden>
+
+            <span class="etiqueta">
+                HAS DESCUBIERTO ALGO
+            </span>
+
+            <div class="ornamento">✦</div>
+
+            <h2>Hay algo para ti...</h2>
+
+            <p class="texto-sorpresa">
+                Algunas palabras merecen esperar
+                el momento indicado para ser leídas.
+            </p>
+
+            <button
+                type="button"
+                class="sobre"
+                id="sobre"
+                aria-label="Abrir el sobre">
+
+                <span class="parte-interior"></span>
+
+                <span class="solapa"></span>
+
+                <span class="sello">✦</span>
+
+            </button>
+
+            <p class="instruccion-sobre" id="instruccionSobre">
+                Toca el sello dorado para abrir tu carta.
+            </p>
+
+        </section>
+
+
+        <!-- CARTA -->
+        <section id="carta" class="carta" hidden>
+
+            <div class="carta-contenido">
+
+                <span class="etiqueta-carta">
+                    UNAS PALABRAS PARA TI
+                </span>
+
+                <div class="ornamento">✧</div>
+
+                <h2>Para Brayan</h2>
+
+                <p class="saludo">
+                    Hay algo que quiero compartir contigo...
+                </p>
+
+                <div class="separador">
+                    <span>♡</span>
+                </div>
+
+                <!-- EDITA AQUÍ TU CARTA -->
+                <div class="mensaje-carta">
+
+                    <p>
+                        A veces no nos damos cuenta de lo
+                        importantes que pueden llegar a ser
+                        ciertos momentos y las personas
+                        con quienes los compartimos.
+                    </p>
+
+                    <p>
+                        Quiero aprovechar este espacio para compartirte mis sentimientos 
+                quiero que sepas que te doy las gracias por todo este año que has estado
+                a mi lado a pesar de todo, a pesar de que no soy la mejor persona del mundo
+                ni el mejor amigo del mundo.
+                    </p>
+
+                    <p>
+                        Pero a pesar de eso quiero que sepas que te amo y te esoy agradecido
+                        por todo lo que has hecho por mi, por no rendirte conmigo a pesar de como soy
+                        por invitarme a ser mejor persona y que sepas que jamas olvidare lo que has hecho
+                        por mi.
+                    </p>
+
+                    <p>
+                       Por eso quiero pedirte perdon por que no culmine los cursos a pesar de que ya faltaba poco
+                       y la verdad siempre he sido asi siempre dejo todo.
+                       Pero sabes quiero cambiar y lo voy a hacer por eso te estoy agradecido 
+                       por que me has dado ese valor que me faltaba para seguir adelante cumplir mis logros.
+                       Asi que muchas gracias por todo. 
+                       para mi no heres solo un amigo mas, eres como un hermano para mi.
+                       Y quiero que sepas que siempre voy a estar para ti, cuando me necesites ahi estare 
+                       asi que espero que confies en mi asi como yo en ti.
+                    </p>
+                    <p>
+                        Te amo gracias por siempre estar para mi.
+                    </p>
+
+                </div>
+
+                <div class="firma">
+                    <span>Con cariño,</span>
+                    <strong>Alguien que te aprecia ♡</strong>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="pie">
+
+            <span>✦</span>
+
+            <p>
+                Algunas historias merecen ser recordadas.
+            </p>
+
+            <small>Hecho con cariño.</small>
+
+        </footer>
+
+    </main>
+
+
+    <!-- FUNCIONES DEL JUEGO -->
+    <script>
+
+        function comprobar(numero) {
+
+            const mensaje = document.getElementById("mensaje");
+
+            if (numero === 4) {
+
+                mensaje.textContent = "Has elegido con el corazón...";
+
+                document.getElementById("juego").hidden = true;
+
+                const sorpresa = document.getElementById("sorpresa");
+
+                sorpresa.hidden = false;
+
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+
+            } else {
+
+                mensaje.textContent =
+                    "Parece que todavía puedes recordar un poquito más. Inténtalo nuevamente.";
+
+            }
+
+        }
+
+
+        // ABRIR EL SOBRE
+
+        const sobre = document.getElementById("sobre");
+
+        sobre.addEventListener("click", function () {
+
+            if (sobre.classList.contains("abierto")) {
+                return;
+            }
+
+            sobre.classList.add("abierto");
+
+            document.getElementById("instruccionSobre").textContent =
+                "Tu recuerdo está listo para ser descubierto...";
+
+            setTimeout(function () {
+
+                document.getElementById("sorpresa").hidden = true;
+
+                const carta = document.getElementById("carta");
+
+                carta.hidden = false;
+
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth"
+                });
+
+            }, 1300);
+
+        });
+
+    </script>
+
+</body>
+</html>
